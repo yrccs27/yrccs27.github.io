@@ -58,7 +58,7 @@ h1 em{font-style:italic;color:var(--orange-text)}
 .facts dd{margin:0}
 .figure{margin:0}
 .figure{display:flex;flex-direction:column;align-items:center}
-.figure .logo{width:100%;max-width:26rem;height:auto;display:block}
+.figure .logo{width:100%;max-width:23rem;height:auto;display:block}
 
 /* sections */
 section{border-top:1px solid var(--rule)}
@@ -131,9 +131,12 @@ nav a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-decor
 .host-label{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .host-logo{display:block;width:100%;line-height:0;border-radius:4px}
 .host-logo:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
-.host-logo .ovgu{width:27rem;max-width:100%;height:auto;display:block}
+.host-logo .ovgu{width:23rem;max-width:100%;height:auto;display:block;margin:0 auto}
 /* the logo must stand on white: give it a white plate in dark mode */
 :root[data-theme="dark"] .host-logo .ovgu{background:#fff;border-radius:6px}
+/* funder logo: its white background blends into the page in light mode and stays a white plate in dark mode */
+.host-logo .dfg{width:21rem;max-width:100%;height:auto;display:block;margin:0 auto;mix-blend-mode:multiply}
+:root[data-theme="dark"] .host-logo .dfg{mix-blend-mode:normal;border-radius:6px}
 .ovgu-dark{fill:var(--ovgu-panel)}
 .ovgu-light{fill:var(--ovgu-text)}
 .ovgu-disc{fill:var(--ovgu-disc)}
