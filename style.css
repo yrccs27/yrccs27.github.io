@@ -27,7 +27,7 @@
 .bar-right{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem}
 *{box-sizing:border-box}
 /* EDIT: overall text size. 100% is the browser default; raise or lower to scale all text. */
-html{font-size:112.5%}
+html{font-size:105%}
 body{margin:0}
 body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:1.0625rem;line-height:1.6}
 a{color:var(--orange-text);text-underline-offset:3px}
@@ -124,7 +124,7 @@ nav a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-decor
 .page-head .eyebrow{margin-bottom:.6rem}
 .page-head + section{border-top:0}
 /* travel information on the venue page */
-.travel{margin-top:2.25rem;padding-top:1.75rem;border-top:1px solid var(--rule);max-width:44rem}
+.travel{margin-top:2.25rem;padding-top:1.75rem;border-top:1px solid var(--rule)}
 .travel p{margin:0 0 .9rem}
 /* university logo under the programme logo */
 .host{width:100%;max-width:27rem;margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--rule);display:flex;flex-direction:column;align-items:center;gap:.75rem}
